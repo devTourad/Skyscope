@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <style>
+    .cloud { fill: #09090B; }
+    @media (prefers-color-scheme: dark) { .cloud { fill: #FAFAFA; } }
+  </style>
+  <!-- Sun -->
+  <circle cx="96" cy="96" r="34" fill="#F59E0B"/>
+  <!-- Cloud -->
+  <path class="cloud" d="M 70 182 C 42 182 22 160 22 134 C 22 108 44 86 72 88 C 82 58 114 40 146 50 C 180 40 212 60 216 94 C 244 96 258 120 256 146 C 254 172 232 186 204 186 L 70 182 Z"/>
+</svg>
